@@ -1,0 +1,17 @@
+# Python / Virtual Environment
+backend/venv/
+backend/__pycache__/
+*.pyc
+.env
+
+# Large Datasets & Models 
+# backend/data/VN_housing_dataset.csv
+# backend/app/saved_models/*.joblib
+
+# Node Modules (Frontend)
+frontend/node_modules/
+frontend/dist/
+
+# VS Code / OS
+.vscode/
+.DS_Store
